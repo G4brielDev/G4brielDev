@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Animated technology orbit">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#00D4FF"/><stop offset="1" stop-color="#FF2E9A"/></linearGradient></defs>
+<rect width="900" height="300" rx="28" fill="#050816"/>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-dasharray="7 9" opacity=".75">
+<ellipse cx="450" cy="150" rx="330" ry="92"><animate attributeName="stroke-dashoffset" values="0;-160" dur="8s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="450" cy="150" rx="220" ry="62"><animate attributeName="stroke-dashoffset" values="0;160" dur="6s" repeatCount="indefinite"/></ellipse></g>
+<circle cx="450" cy="150" r="58" fill="#0B2A6B" stroke="url(#g)" stroke-width="3"/>
+<text x="450" y="143" text-anchor="middle" fill="#fff" font-family="Arial" font-size="24" font-weight="700">LeadHunter</text>
+<text x="450" y="172" text-anchor="middle" fill="#00D4FF" font-family="Arial" font-size="24" font-weight="700">IA</text>
+<g font-family="Arial" font-size="19" font-weight="700" text-anchor="middle">
+<g><circle r="34" fill="#111827" stroke="#FFD43B"/><text y="6" fill="#FFD43B">Python</text><animateMotion dur="12s" repeatCount="indefinite" path="M120,150 a330,92 0 1,0 660,0 a330,92 0 1,0 -660,0"/></g>
+<g><circle r="34" fill="#111827" stroke="#F7DF1E"/><text y="6" fill="#F7DF1E">JS</text><animateMotion dur="12s" begin="-3s" repeatCount="indefinite" path="M120,150 a330,92 0 1,0 660,0 a330,92 0 1,0 -660,0"/></g>
+<g><circle r="34" fill="#111827" stroke="#00D4FF"/><text y="6" fill="#00D4FF">APIs</text><animateMotion dur="12s" begin="-6s" repeatCount="indefinite" path="M120,150 a330,92 0 1,0 660,0 a330,92 0 1,0 -660,0"/></g>
+<g><circle r="34" fill="#111827" stroke="#FF2E9A"/><text y="6" fill="#FF2E9A">Dados</text><animateMotion dur="12s" begin="-9s" repeatCount="indefinite" path="M120,150 a330,92 0 1,0 660,0 a330,92 0 1,0 -660,0"/></g>
+</g></svg>
