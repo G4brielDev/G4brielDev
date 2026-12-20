@@ -1,148 +1,60 @@
-# Olá folks, Sou o Gabriel Lima!
+# Gabriel Lima
 
-![Profile Banner](https://github.com/G4brielDev/G4brielDev/blob/main/Black%20Minimal%20Motivation%20Quote%20LinkedIn%20Banner.gif)
+### Desenvolvedor vibe coding · Fundador da LeadHunter IA
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GabrielDev&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="views" />
-</p>
+Sou estudante de Análise e Desenvolvimento de Sistemas na Unipê de João Pessoa e desenvolvo produtos digitais para pequenos negócios por meio da **LeadHunter IA**, minha empresa.
 
-<h3 align="center">🚀 Software Developer | Web Designer | Mobile Apps | AI Solutions</h3>
+Trabalho com **vibe coding**: uso ferramentas de inteligência artificial para construir aplicativos, sites e automações, sempre partindo do problema real do negócio, definindo o fluxo do produto, testando o resultado e corrigindo o comportamento até funcionar na rotina do cliente.
 
-<p align="center">
-Transforming ideas into high-conversion websites, dashboards, mobile apps and digital experiences that generate real business results.
-</p>
+Entendo as tecnologias envolvidas nos projetos, incluindo **integrações com APIs e bancos de dados**. Também consigo **ler código e compreender sua estrutura** para acompanhar, revisar e orientar os ajustes.
 
----
+Com a mesma honestidade: **não sou programador tradicional e não crio código do zero**. Se me pedirem para montar uma estrutura de HTML e CSS manualmente, do zero, eu não consigo fazer isso. Minha força está em entender o produto, a lógica, as integrações e a operação — e transformar isso em solução funcionando com apoio de IA.
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=G4brielDev&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,python,html,css,nodejs,git,github,vscode&theme=dark" />
-</p>
+Baseado em São Lourenço da Mata, na Região Metropolitana do Recife.
 
 ---
 
-## 💡 About Me
+## Projetos atuais
 
-Olá! Sou **Gabriel Lima**, desenvolvedor de software com experiência em **websites modernos, landing pages, dashboards, automações e apps mobile**.
+### Pedidos APP — LeadHunter IA
+Aplicativo Android para organizar pedidos de delivery: fila de preparo, estoque, caixa e acompanhamento até a entrega. Funciona offline e foi pensado para a rotina real do balcão e da cozinha.
 
-Meu diferencial é unir:
+### LeadHunter ADM
+Painel interno de gestão da operação: clientes, ativações, testes, financeiro e atendimento automatizado de novos contatos vindos de campanhas, com passagem para atendimento humano no fechamento.
 
-* 💻 **Desenvolvimento de software**
-* 📈 **Estratégia de conversão e vendas**
-* 🎯 **Experiência do usuário**
-* 🚀 **Soluções para negócios reais**
+### CRM de pedidos pelo WhatsApp
+Organização de pedidos que chegam pelo WhatsApp em uma fila clara, com confirmação e avisos ao cliente sem trocar o número da loja.
 
-Atualmente focado em criar produtos digitais que ajudam empresas a **captar clientes, automatizar processos e vender mais**.
+### Zelo
+Gestor financeiro pelo WhatsApp: lançamento de gastos por texto, áudio ou foto da nota, com controle pessoal simples e direto no celular do próprio cliente.
 
----
+### Sites e cardápios digitais
+Sites comerciais e cardápios digitais para negócios locais, com catálogo por modelos numerados, pedido direto no WhatsApp da loja e página rápida no celular.
 
-## 💼 Services
-
-* 🌐 Landing Pages de Alta Conversão
-* 🍔 Cardápios Digitais para Delivery
-* 🛍️ Lojas Virtuais
-* 📊 Dashboards PHP + MySQL
-* 📱 Aplicativos Flutter
-* 🤖 Automação para WhatsApp
-* 🧠 Soluções com IA
-* 🏢 Sites institucionais para negócios locais
+> Os produtos da LeadHunter IA são projetos comerciais da minha empresa. O código-fonte fica em repositórios privados e não é open source; aqui apresento apenas o que cada produto faz, sem expor código, clientes ou dados internos.
 
 ---
 
-# 🌍 Real Client Projects
+## O que eu faço
 
-## ❄️ Pedro Refrigeração
+- Desenvolvimento de produtos digitais com vibe coding e apoio de IA
+- Aplicativos Android para operação de pequenos negócios
+- Sites, landing pages e cardápios digitais
+- Automação de atendimento e organização de pedidos pelo WhatsApp
+- Integrações com APIs e bancos de dados
+- Leitura, revisão e compreensão da estrutura do código dos projetos
+- Tráfego pago e criativos para captação de clientes
+- Vídeo e conteúdo para redes sociais de negócios locais
 
-🔗 [https://pedrorefrigera.netlify.app/](https://pedrorefrigera.netlify.app/)
+## Tecnologias com que trabalho
 
-Site comercial com foco em captação de leads, SEO local e CTA direto para WhatsApp.
-
----
-
-## 🎤 MC Mari
-
-🔗 [https://mcmari.netlify.app/](https://mcmari.netlify.app/)
-
-Landing page artística com branding forte, links para Spotify/YouTube e foco em autoridade digital.
-
----
-
-## 🛍️ DaNorte Store
-
-🔗 [https://danorte-br.netlify.app/](https://danorte-br.netlify.app/)
-
-Loja virtual moderna com catálogo, filtros, carrinho e fluxo para pedidos no WhatsApp.
+Python · HTML · CSS · JavaScript · APIs · Bancos de dados · Git · GitHub Actions
 
 ---
 
-## 💈 Lee Cortes
+## Contato
 
-🔗 [https://leecortes.netlify.app/](https://leecortes.netlify.app/)
-
-Website para barbearia com design premium, mapa integrado e captação de agendamentos.
-
----
-
-## 🍗 CoxiLove
-
-🔗 [https://coxilove.netlify.app/](https://coxilove.netlify.app/)
-
-Cardápio digital otimizado para delivery com experiência rápida de pedido.
-
----
-
-# 🚀 Featured Products & Systems
-
-## 📊 Sistema de Leads
-
-Dashboard em **PHP + MySQL** para distribuição inteligente de leads e rastreamento de cliques.
-
-## ⚽ Pelada VIP (Flutter)
-
-Aplicativo mobile para organização de partidas com ranking, timer e criação de times.
-
-## 🏢 App do Colaborador
-
-Conceito de aplicativo Android para colaboradores acessarem escala, contracheque e comunicados.
-
----
-
-# 🎓 Academic & Personal Projects
-
-* 📖 **BibleHelp** → memorização de escrituras em C#
-* 📝 **Journal** → diário interativo em C#
-* 🌐 **Portfolio Website** → [https://gabrielldev.netlify.app/](https://gabrielldev.netlify.app/)
-
----
-
-# 🧠 Tech Stack
-
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-FF4F8B?style=for-the-badge&logo=lovable&logoColor=white)
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white)
-
----
-
-# 🌐 Connect With Me
-
-* 📸 Instagram: [https://www.instagram.com/gabriell.dev_/](https://www.instagram.com/gabriell.dev_/)
-* 💼 LinkedIn: [https://www.linkedin.com/in/gabriel-lima-567790209/](https://www.linkedin.com/in/gabriel-lima-567790209/)
-* 💻 GitHub: [https://github.com/GLima2021](https://github.com/GLima2021)
-* 📞 WhatsApp: [https://wa.me/81971031076](https://wa.me/81971031076)
-
----
-
-> 💡 **Building digital products that generate leads, sales and real business impact.**
->
-> 🚀 **Open to freelance projects, partnerships and remote opportunities.**
+- Portfólio: https://leadhunter-ia.netlify.app/
+- Instagram: [@g4b_dev](https://www.instagram.com/g4b_dev/)
+- LinkedIn: https://www.linkedin.com/in/gabriel-lima-567790209/
+- WhatsApp comercial: https://wa.me/5581971031076
